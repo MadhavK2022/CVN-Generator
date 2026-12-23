@@ -1,0 +1,11 @@
+# Firmware and generated records: do not publish
+*.hex
+*.s19
+*.csv
+*.txt
+!version_info.txt
+regions*.json
+
+# Build output
+*.exe
+__pycache__/
